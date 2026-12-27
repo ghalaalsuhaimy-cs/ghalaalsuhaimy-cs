@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320"><rect width="1200" height="320" rx="10" fill="#0f2340"/>
+<rect x="760" width="440" height="320" rx="10" fill="#f6f4ef"/><rect x="760" width="12" height="320" fill="#c2a366"/>
+<g font-family="Liberation Sans,Helvetica,Arial,sans-serif">
+<text x="70" y="135" font-size="56" font-weight="bold" fill="#fff">Ghala Alsuhaymi</text>
+<rect x="72" y="160" width="90" height="3" fill="#c2a366"/>
+<text x="72" y="205" font-size="26" fill="#dbe3ef">Computer Science Student</text>
+<text x="72" y="240" font-size="21" fill="#a9b7cc">Taif University · Saudi Arabia</text>
+<g fill="#0f2340"><text x="815" y="82" font-size="24" font-weight="bold">Contact</text>
+<g font-size="14" fill="#8a6f3c" font-weight="bold"><text x="815" y="135">EMAIL</text><text x="815" y="215">GITHUB</text></g>
+<g font-size="19"><text x="815" y="162">ghalaalsuhaimy@gmail.com</text><text x="815" y="242">github.com/ghalaalsuhaimy-cs</text></g></g></g></svg>
